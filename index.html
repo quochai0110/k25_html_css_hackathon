@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngày Xuân Quê Em - Chuyến Xe Về Nhà</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ========== TOP BAR (tuỳ chọn cho sinh động) ========== -->
+    <div class="topbar">
+      <span class="tag">🌸 Ngày xuân quê em</span>
+      <span class="tag">🧧 Lì xì may mắn</span>
+      <span class="tag">🍃 Lá dong – Bánh chưng</span>
+    </div>
+
+    <!-- ========== HEADER / BANNER ========== -->
+    <header class="banner" id="home">
+      <div class="banner-inner">
+        <h1>Chuyến Xe Về Nhà</h1>
+        <p class="slogan">Tết là khi ta trở về</p>
+
+        <!-- Trang trí position absolute -->
+        <span class="decor decor-1">🚌</span>
+        <span class="decor decor-2">🧧</span>
+        <span class="decor decor-3">🌼</span>
+
+        <!-- Nút giả (không cần JS) -->
+        <a class="btn" href="#wishes">Gửi lời chúc về nhà</a>
+      </div>
+    </header>
+
+    <!-- ========== MAIN WRAPPER ========== -->
+    <main class="wrap">
+      <!-- ========== SECTION: STORY ========== -->
+      <section class="card story" id="story">
+        <h2>Cuối năm – người ta chỉ mong một chuyến xe</h2>
+
+        <p>
+          Khi phố lên đèn, người ta bắt đầu đếm ngược từng ngày. Những chiếc túi
+          quà được gói vội, những chuyến xe kín chỗ, và những cuộc gọi hỏi nhau:
+          <b>“Khi nào về?”</b>
+        </p>
+        <p>
+          Với người xa quê, Tết không chỉ là mâm cơm hay pháo hoa. Tết là khoảnh
+          khắc bước qua cánh cửa nhà, nghe một câu giản dị:
+          <i>“Về rồi hả con?”</i>
+        </p>
+
+        <!-- Dải nhấn (pseudo-element + box model) -->
+        <div class="quote">“Dù bạn ở đâu, Tết vẫn đang chờ bạn về nhà.”</div>
+      </section>
+
+      <!-- ========== SECTION: CHARACTERS (TABLE) ========== -->
+      <section class="card characters" id="characters">
+        <h2>Những người trên chuyến xe cuối năm</h2>
+
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>Nhân vật</th>
+              <th>Vai trò</th>
+              <th>Chuyện cuối năm</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Mai</td>
+              <td>Sinh viên năm cuối</td>
+              <td>
+                Lần đầu thực tập, tiết kiệm từng khoản nhưng vẫn mua vé về quê
+                ăn Tết.
+              </td>
+            </tr>
+            <tr>
+              <td>Tuấn</td>
+              <td>Nhân viên văn phòng</td>
+              <td>
+                Chạy deadline tới 29 Tết, chỉ mong kịp bữa cơm giao thừa với ba
+                mẹ.
+              </td>
+            </tr>
+            <tr>
+              <td>Bà Năm</td>
+              <td>Mẹ ở quê</td>
+              <td>
+                Sáng nào cũng quét lại sân, chuẩn bị mứt, nấu bánh – chỉ để chờ
+                con về.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <section class="card market" id="market">
+        <h2>Gian hàng xuân quê em</h2>
+        <p class="sub">
+          Một góc chợ Tết nhỏ: mua một món quà, gửi một chút yêu thương về nhà.
+        </p>
+        <table class="tbl">
+          <thead>
+            <tr>
+              <th>Hình</th>
+              <th>Món Tết</th>
+              <th>Giá</th>
+              <th>Mô tả</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>🍃</td>
+              <td>Lá dong</td>
+              <td>15.000đ</td>
+              <td>Gói bánh chưng, thơm mùi Tết quê.</td>
+            </tr>
+            <tr>
+              <td>🎂</td>
+              <td>Bánh chưng</td>
+              <td>80.000đ</td>
+              <td>Nếp dẻo, đậu xanh bùi, thịt mỡ vừa.</td>
+            </tr>
+            <tr>
+              <td>🍬</td>
+              <td>Mứt Tết</td>
+              <td>50.000đ</td>
+              <td>Mứt dừa, gừng, quất — đủ vị ngày xuân.</td>
+            </tr>
+            <tr>
+              <td>🧧</td>
+              <td>Bao lì xì</td>
+              <td>20.000đ</td>
+              <td>Bộ 10 cái, sắc đỏ may mắn.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ========== SECTION: WISHES (FORM) ========== -->
+      <section class="card wishes" id="wishes">
+        <h2>Gửi lời chúc về nhà</h2>
+        <p class="sub">
+          Viết vài dòng gửi về gia đình — để Tết ở gần hơn một chút.
+        </p>
+
+        <form class="frm" action="#">
+          <label for="fullname">Họ tên <span class="req">*</span></label>
+          <input
+            id="fullname"
+            type="text"
+            placeholder="Ví dụ: Nguyễn Văn A"
+            required
+          />
+
+          <label for="email">Email <span class="req">*</span></label>
+          <input
+            id="email"
+            type="email"
+            placeholder="vidu@email.com"
+            required
+          />
+
+          <label for="phone">Số điện thoại</label>
+          <input id="phone" type="tel" placeholder="09xx xxx xxx" />
+
+          <label>Người nhận</label>
+          <div class="radio-group">
+            <label class="radio-item">
+              <input type="radio" name="to" /> Cha
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="to" /> Mẹ
+            </label>
+            <label class="radio-item">
+              <input type="radio" name="to" /> Ông bà
+            </label>
+          </div>
+
+          <label for="wish">Lời chúc <span class="req">*</span></label>
+          <textarea
+            id="wish"
+            rows="5"
+            placeholder="Con chúc..."
+            required
+          ></textarea>
+
+          <button class="btn-submit" type="submit">Gửi lời chúc</button>
+        </form>
+      </section>
+      <section class="card contact" id="contact">
+        <h2>Liên hệ</h2>
+        <p>Nếu bạn muốn góp thêm câu chuyện cuối năm, hãy để lại thông tin.</p>
+
+        <div class="contact-box">
+          <span class="pin">📍</span>
+          <p><b>Địa điểm:</b> Làng Xuân, PTIT</p>
+          <p><b>Hotline:</b> 0123 456 789</p>
+          <p><b>Email:</b> ptit@gmail.vn</p>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>
+        © 2026 Ngày Xuân Quê Em • “Dù bạn ở đâu, Tết vẫn đang chờ bạn về nhà.”
+      </p>
+      <p>
+        <a href="#home">Về đầu trang</a> • <a href="#market">Gian hàng</a> •
+        <a href="#wishes">Gửi lời chúc</a>
+      </p>
+    </footer>
+    <script>
+      // Chặn menu chuột phải
+      document.addEventListener("contextmenu", (e) => e.preventDefault());
+
+      // Chặn chọn văn bản (không tuyệt đối)
+      document.addEventListener("selectstart", (e) => e.preventDefault());
+
+      // Chặn kéo thả
+      document.addEventListener("dragstart", (e) => e.preventDefault());
+      document.addEventListener("keydown", (e) => {
+        const k = e.key.toLowerCase();
+
+        // F12
+        if (e.key === "F12") e.preventDefault();
+
+        // Ctrl+Shift+I / J / C (Chrome/Edge)
+        if (e.ctrlKey && e.shiftKey && (k === "i" || k === "j" || k === "c"))
+          e.preventDefault();
+
+        // Ctrl+U (view source)
+        if (e.ctrlKey && k === "u") e.preventDefault();
+
+        // Cmd+Opt+I (macOS)
+        if (e.metaKey && e.altKey && k === "i") e.preventDefault();
+      });
+    </script>
+  </body>
+</html>
